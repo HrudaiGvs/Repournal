@@ -1,0 +1,8 @@
+3D body model (assets/models/body.bin)
+
+"Human Body" by dungdao (https://sketchfab.com/dung2606),
+https://sketchfab.com/3d-models/human-body-4e2217df08ac4f1386bd3dfc5a70944b
+licensed under CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/).
+
+Changes: decimated to 90k triangles, vertices tagged by muscle group,
+converted to a compact binary format.
